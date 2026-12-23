@@ -1,0 +1,166 @@
+{
+  "skills": {
+    "channels-setup": {
+      "commit": "371568556658d7884da0f4cb124585129ee37a92",
+      "computedHash": "096f475834f2b21974fdd477e2c3407cf5410debc881360153ec293671ea7d02",
+      "skillPath": "skills/channels-setup/SKILL.md",
+      "source": "CopilotKit/CopilotKit",
+      "sourceType": "github"
+    },
+    "chrome-extensions": {
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "computedHash": "802ef1e0135ebd69e0eec533914754ba8ed0f080af86e55400de6e7fb22e6bae",
+      "skillPath": "skills/chrome-extensions/SKILL.md",
+      "source": "GoogleChrome/modern-web-guidance",
+      "sourceType": "github"
+    },
+    "copilotkit": {
+      "commit": "371568556658d7884da0f4cb124585129ee37a92",
+      "computedHash": "484d0a65f119b30fcd17fbf961dc23d55f124a120d1096a6c533f542ee4e990c",
+      "skillPath": "skills/copilotkit/SKILL.md",
+      "source": "CopilotKit/CopilotKit",
+      "sourceType": "github"
+    },
+    "copilotkit-channels": {
+      "commit": "371568556658d7884da0f4cb124585129ee37a92",
+      "computedHash": "f32ad78afc95858d3997a6cb3a5a907ca3ff85877be6aff65f76233bb39fce28",
+      "skillPath": "skills/copilotkit-channels/SKILL.md",
+      "source": "CopilotKit/CopilotKit",
+      "sourceType": "github"
+    },
+    "copilotkit-cli": {
+      "commit": "371568556658d7884da0f4cb124585129ee37a92",
+      "computedHash": "5d00d008b502eb832ecc7dfe2da4891f1e5ea8b2aaeb9f8753e44dffa9b7eba0",
+      "skillPath": "skills/copilotkit-cli/SKILL.md",
+      "source": "CopilotKit/CopilotKit",
+      "sourceType": "github"
+    },
+    "docker-agent-config": {
+      "commit": "80c327c9d2303393b0604aa04a61bfe84bb0e739",
+      "computedHash": "19abb44f95549b10093ae2427af645882b4d44ff200e2c2f027e8f9bfb954574",
+      "skillPath": "skills/docker-agent-config/SKILL.md",
+      "source": "docker/skills",
+      "sourceType": "github"
+    },
+    "docker-agent-deploy": {
+      "commit": "80c327c9d2303393b0604aa04a61bfe84bb0e739",
+      "computedHash": "46ac68576d29f96b569f1b8725174296d2c906d16ce410b6fa1b2d7396e1ac65",
+      "skillPath": "skills/docker-agent-deploy/SKILL.md",
+      "source": "docker/skills",
+      "sourceType": "github"
+    },
+    "docker-agent-run": {
+      "commit": "80c327c9d2303393b0604aa04a61bfe84bb0e739",
+      "computedHash": "f05f6c8b02a4ee4915e15c5eb2b4e28063bc1a45b9b42409c89c5efa90afedcf",
+      "skillPath": "skills/docker-agent-run/SKILL.md",
+      "source": "docker/skills",
+      "sourceType": "github"
+    },
+    "docker-build-strategies": {
+      "commit": "80c327c9d2303393b0604aa04a61bfe84bb0e739",
+      "computedHash": "0b6b2ea39f0899c4f45aaf79f2e37c33fd54ae57d0529f2b0c1a7bf0ae799ccb",
+      "skillPath": "skills/docker-build-strategies/SKILL.md",
+      "source": "docker/skills",
+      "sourceType": "github"
+    },
+    "docker-compose-patterns": {
+      "commit": "80c327c9d2303393b0604aa04a61bfe84bb0e739",
+      "computedHash": "9cf1a77802ad89ca8f63c644663dd9fd14746ddec24d3c95bd289649dda2bf96",
+      "skillPath": "skills/docker-compose-patterns/SKILL.md",
+      "source": "docker/skills",
+      "sourceType": "github"
+    },
+    "docker-destructive-guardrails": {
+      "commit": "80c327c9d2303393b0604aa04a61bfe84bb0e739",
+      "computedHash": "a13b6f5eac525d03beb9c7bb407f4193f2c3b13db8e4e45b7c0f088e576fb42b",
+      "skillPath": "skills/docker-destructive-guardrails/SKILL.md",
+      "source": "docker/skills",
+      "sourceType": "github"
+    },
+    "docker-docs": {
+      "commit": "80c327c9d2303393b0604aa04a61bfe84bb0e739",
+      "computedHash": "5d42c91f5e5f617be98713ffde65efd68c3a14bf1f39166c8d8e5369d1d3d80a",
+      "skillPath": "skills/docker-docs/SKILL.md",
+      "source": "docker/skills",
+      "sourceType": "github"
+    },
+    "docker-project-foundations": {
+      "commit": "80c327c9d2303393b0604aa04a61bfe84bb0e739",
+      "computedHash": "f4df8613520ba071fcbff60b7ca5e829d2d9d26424125738e1611a6425c85f53",
+      "skillPath": "skills/docker-project-foundations/SKILL.md",
+      "source": "docker/skills",
+      "sourceType": "github"
+    },
+    "docker-sandboxes-kits": {
+      "commit": "80c327c9d2303393b0604aa04a61bfe84bb0e739",
+      "computedHash": "d0985a1370ea8fc9aee5a992cd9830579912a9aa666a2dcbbc0e3abc859fa33b",
+      "skillPath": "skills/docker-sandboxes-kits/SKILL.md",
+      "source": "docker/skills",
+      "sourceType": "github"
+    },
+    "docker-sandboxes-lifecycle": {
+      "commit": "80c327c9d2303393b0604aa04a61bfe84bb0e739",
+      "computedHash": "246743e5c40478876dd6a6203d619f5244d81555e4ff54ce7be3b5d97daa10d3",
+      "skillPath": "skills/docker-sandboxes-lifecycle/SKILL.md",
+      "source": "docker/skills",
+      "sourceType": "github"
+    },
+    "docker-sandboxes-network-credentials": {
+      "commit": "80c327c9d2303393b0604aa04a61bfe84bb0e739",
+      "computedHash": "bc156eb85b981f4dfd39eac5ff2bed42f5916e20423808502ccda3463def41ad",
+      "skillPath": "skills/docker-sandboxes-network-credentials/SKILL.md",
+      "source": "docker/skills",
+      "sourceType": "github"
+    },
+    "inspector-docs": {
+      "commit": "371568556658d7884da0f4cb124585129ee37a92",
+      "computedHash": "9a371aa042f89739f265be1aa0d9dac436505b7abaab92248b032a8b5934956a",
+      "skillPath": "skills/inspector-docs/SKILL.md",
+      "source": "CopilotKit/CopilotKit",
+      "sourceType": "github"
+    },
+    "inspector-workbench": {
+      "commit": "371568556658d7884da0f4cb124585129ee37a92",
+      "computedHash": "5507a112238141b664290171da99ba9afdc130ef2c0672a76775c8e363b997d8",
+      "skillPath": "skills/inspector-workbench/SKILL.md",
+      "source": "CopilotKit/CopilotKit",
+      "sourceType": "github"
+    },
+    "intelligence-docs": {
+      "commit": "371568556658d7884da0f4cb124585129ee37a92",
+      "computedHash": "210cb651735a113d8f8b192b86f3358d2fe1a0de297f22789edbaab4b6688f85",
+      "skillPath": "skills/intelligence-docs/SKILL.md",
+      "source": "CopilotKit/CopilotKit",
+      "sourceType": "github"
+    },
+    "intelligence-vocabulary": {
+      "commit": "371568556658d7884da0f4cb124585129ee37a92",
+      "computedHash": "63a0da712bc0d9a1fa987188e6137b846c06bd5fbf0cb24825932b520e9397b7",
+      "skillPath": "skills/intelligence-vocabulary/SKILL.md",
+      "source": "CopilotKit/CopilotKit",
+      "sourceType": "github"
+    },
+    "modern-web-guidance": {
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "computedHash": "cea4e1fd92b904de76fde0c8509b57ee371872d132aedcf67ba343579371d5f9",
+      "skillPath": "skills/modern-web-guidance/SKILL.md",
+      "source": "GoogleChrome/modern-web-guidance",
+      "sourceType": "github"
+    },
+    "pydantic": {
+      "commit": "4de843281f5c2799548c39162b248141db03d39d",
+      "computedHash": "434540e43897b5ad8db567d7a77bd71ec0522e10134aaa23941050ca7ff7e1e7",
+      "skillPath": "skills/pydantic/SKILL.md",
+      "source": "pydantic/skills",
+      "sourceType": "github"
+    },
+    "setup-slack-channel": {
+      "commit": "371568556658d7884da0f4cb124585129ee37a92",
+      "computedHash": "caa044987fc31652735acf26d7206257e63469db5fefdf8ce534c2ee6e9bece1",
+      "skillPath": "skills/setup-slack-channel/SKILL.md",
+      "source": "CopilotKit/CopilotKit",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

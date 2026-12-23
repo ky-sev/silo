@@ -1,0 +1,197 @@
+:host {
+  display: block;
+  min-block-size: 100dvh;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-block-size: 100dvh;
+  background: var(--silo-surface-page);
+  color: var(--silo-text-primary);
+}
+
+.skip-link {
+  position: fixed;
+  inset-block-start: 0.75rem;
+  inset-inline-start: 0.75rem;
+  z-index: 1000;
+  padding: 0.55rem 0.9rem;
+  background: var(--silo-surface-primary);
+  color: var(--silo-text-on-primary);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+
+  &:focus-visible {
+    outline: 3px solid var(--silo-focus-ring);
+    outline-offset: 2px;
+  }
+}
+
+.app-header {
+  background: var(--silo-surface-card);
+  border-block-end: 1px solid var(--silo-border-strong);
+}
+
+.app-header__inner {
+  inline-size: 100%;
+  max-inline-size: 1120px;
+  margin-inline: auto;
+  padding: 0.75rem 1.5rem;
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  min-block-size: var(--silo-target-size);
+  text-decoration: none;
+
+  &:focus-visible {
+    outline: 2px solid var(--silo-focus-ring);
+    outline-offset: 4px;
+  }
+}
+
+.brand__mark {
+  inline-size: 0.625rem;
+  block-size: 0.625rem;
+  background: var(--silo-accent);
+  flex-shrink: 0;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--silo-text-primary);
+}
+
+.app-badge {
+  font-family: var(--silo-font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--silo-text-muted);
+  padding-inline-start: 0.625rem;
+  border-inline-start: 1px solid var(--silo-border-subtle);
+}
+
+.app-nav__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1.25rem;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  min-block-size: var(--silo-target-size);
+  padding: 0.35rem 0.15rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--silo-text-muted);
+  text-decoration: none;
+  border-block-end: 2px solid transparent;
+  transition:
+    color 140ms ease,
+    border-color 140ms ease;
+
+  &:hover {
+    color: var(--silo-text-primary);
+    border-block-end-color: var(--silo-border-subtle);
+  }
+
+  &:active {
+    color: var(--silo-accent);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--silo-focus-ring);
+    outline-offset: 3px;
+  }
+
+  &[aria-current='page'] {
+    color: var(--silo-text-primary);
+    border-block-end-color: var(--silo-accent);
+
+    .nav-link__idx {
+      color: var(--silo-accent);
+    }
+  }
+}
+
+.nav-link__idx {
+  font-family: var(--silo-font-mono);
+  font-size: 0.625rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--silo-text-muted);
+  vertical-align: super;
+  line-height: 1;
+}
+
+.main-content {
+  flex: 1;
+  inline-size: 100%;
+  max-inline-size: 1120px;
+  margin-inline: auto;
+  padding: 3rem 1.5rem 5.5rem;
+  box-sizing: border-box;
+
+  &:focus {
+    outline: none;
+  }
+}
+
+.app-footer {
+  border-block-start: 1px solid var(--silo-border-subtle);
+  background: var(--silo-surface-card);
+}
+
+.app-footer__inner {
+  inline-size: 100%;
+  max-inline-size: 1120px;
+  margin-inline: auto;
+  padding: 1rem 1.5rem;
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  font-family: var(--silo-font-mono);
+  font-size: 0.725rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--silo-text-muted);
+}
+
+@media (forced-colors: active) {
+  .brand__mark {
+    background: CanvasText;
+  }
+
+  .nav-link[aria-current='page'] {
+    border-block-end-color: LinkText;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+}

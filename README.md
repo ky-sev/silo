@@ -9,7 +9,7 @@ Each feature lives in its own isolated bounded context ("silo"), making it easy 
 - **Frontend (`frontend/`)**: Angular + CopilotKit
 - **Backend (`backend/`)**: Python, FastAPI, Pydantic, PostgreSQL
 - **Internal Console (`streamlit/`)**: Streamlit (evals, prompt testing, event/DB inspection)
-- **Infrastructure**: Docker Compose (full-stack services + PostgreSQL 16)
+- **Infrastructure**: Docker Compose (full-stack services + PostgreSQL 19)
 
 ## Repository Layout
 
@@ -61,8 +61,12 @@ Each bounded context under `backend/app/contexts/<context>/` is split into four 
 # Copy default env vars if you want to customize ports or credentials
 cp .env.example .env
 
-# Build and start Postgres, backend (8000), frontend (4200), and streamlit (8501)
+# Build and start Postgres 19, backend (8000), frontend (4200), and streamlit (8501)
 docker compose up --build
+
+# Optional: include self-hosted open-source Langfuse on http://localhost:3000
+# (auto-provisions local keys pk-lf-silo-local / sk-lf-silo-local)
+docker compose --profile langfuse up -d
 ```
 
 ### Option B: Run Services Individually

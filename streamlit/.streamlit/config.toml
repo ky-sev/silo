@@ -1,0 +1,36 @@
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseRadius = "8px"
+buttonRadius = "8px"
+metricValueFontSize = "2rem"
+metricValueFontWeight = 700
+linkUnderline = false
+paddingTop = "1.25rem"
+paddingBottom = "2rem"
+
+[theme.light]
+primaryColor = "#1D4ED8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6F9"
+textColor = "#111827"
+linkColor = "#1D4ED8"
+borderColor = "#D8DEE6"
+dataframeBorderColor = "#D8DEE6"
+dataframeHeaderBackgroundColor = "#F4F6F9"
+dataframeHeaderTextColor = "#111827"
+chartCategoricalColors = ["#1D4ED8", "#0F766E", "#B45309", "#7C3AED", "#BE123C", "#0369A1", "#4B5563"]
+
+[theme.dark]
+primaryColor = "#2563EB"
+backgroundColor = "#0E1117"
+secondaryBackgroundColor = "#171C26"
+textColor = "#F3F4F6"
+linkColor = "#60A5FA"
+borderColor = "#2B3344"
+dataframeBorderColor = "#2B3344"
+dataframeHeaderBackgroundColor = "#171C26"
+dataframeHeaderTextColor = "#F3F4F6"
+chartCategoricalColors = ["#60A5FA", "#2DD4BF", "#F59E0B", "#A78BFA", "#FB7185", "#38BDF8", "#9CA3AF"]

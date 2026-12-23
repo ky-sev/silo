@@ -1,1 +1,149 @@
-/* You can add global styles to this file, and also import other style files */
+@import '@copilotkit/angular/styles.css';
+
+:root {
+  color-scheme: light;
+
+  --silo-target-size: 24px;
+  --silo-font-sans:
+    'Helvetica Neue', Helvetica, 'Liberation Sans', Arial, system-ui,
+    -apple-system, sans-serif;
+  --silo-font-mono:
+    'SFMono-Regular', ui-monospace, Menlo, Monaco, Consolas, monospace;
+
+  /* Swiss Editorial: sharp 0px geometry */
+  --silo-radius-sm: 0px;
+  --silo-radius-md: 0px;
+  --silo-radius-lg: 0px;
+  --silo-radius-pill: 0px;
+
+  /* Pure 3-Color Swiss Palette: White (#ffffff), Black (#000000), International Klein Blue (#002fa7) */
+  --silo-surface-page: #ffffff;
+  --silo-surface-card: #ffffff;
+  --silo-surface-subtle: #f4f4f4;
+  --silo-surface-accent-soft: #eef2ff;
+  --silo-surface-primary: #000000;
+  --silo-surface-primary-hover: #002fa7;
+
+  --silo-text-primary: #000000;
+  --silo-text-secondary: #262626;
+  --silo-text-muted: #525252;
+  --silo-text-on-primary: #ffffff;
+  --silo-text-link: #000000;
+
+  /* Third Color: International Klein Blue (10.7:1 AAA contrast on #ffffff) */
+  --silo-accent: #002fa7;
+  --silo-text-on-accent: #ffffff;
+
+  --silo-border-subtle: #d4d4d4;
+  --silo-border-strong: #000000;
+  --silo-border-accent: #002fa7;
+  --silo-focus-ring: #002fa7;
+
+  /* Status tokens: disciplined 3-color editorial system + distinct geometric marks */
+  --silo-status-live-text: #000000;
+  --silo-status-live-bg: #ffffff;
+  --silo-status-live-border: #000000;
+
+  --silo-status-progress-text: #002fa7;
+  --silo-status-progress-bg: #ffffff;
+  --silo-status-progress-border: #002fa7;
+
+  --silo-status-soon-text: #525252;
+  --silo-status-soon-bg: #ffffff;
+  --silo-status-soon-border: #737373;
+
+  --silo-status-info-accent: #002fa7;
+  --silo-status-success-accent: #000000;
+  --silo-status-warning-accent: #002fa7;
+}
+
+@media (pointer: coarse) {
+  :root {
+    --silo-target-size: 44px;
+  }
+}
+
+html {
+  min-height: 100%;
+  scroll-padding-bottom: 5.5rem;
+  accent-color: var(--silo-accent);
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: var(--silo-font-sans);
+  line-height: 1.5;
+  text-align: start;
+  overflow-wrap: break-word;
+  background-color: var(--silo-surface-page);
+  color: var(--silo-text-primary);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+:where(a, code) {
+  overflow-wrap: anywhere;
+}
+
+.silo-mono {
+  font-family: var(--silo-font-mono);
+  font-size: 0.725rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+}
+
+.silo-sheet {
+  background: var(--silo-surface-card);
+  border: 1px solid var(--silo-border-subtle);
+}
+
+:where(dt, dd, li, p) > code {
+  font-family: var(--silo-font-mono);
+  font-size: 0.8rem;
+  background: var(--silo-surface-subtle);
+  color: var(--silo-text-primary);
+  padding: 0.1rem 0.35rem;
+}
+
+::selection {
+  background: var(--silo-accent);
+  color: var(--silo-text-on-accent);
+}
+
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+@media (forced-colors: active) {
+  .silo-sheet {
+    border-color: CanvasText;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

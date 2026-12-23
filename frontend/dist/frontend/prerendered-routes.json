@@ -1,0 +1,12 @@
+{
+  "routes": {
+    "/": {},
+    "/functionalities": {},
+    "/functionalities/copilotkit": {},
+    "/functionalities/langfuse": {},
+    "/functionalities/local-llm-docker": {},
+    "/functionalities/local-ollama": {},
+    "/functionalities/pydantic": {},
+    "/functionalities/streamlit": {}
+  }
+}

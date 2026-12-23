@@ -7,6 +7,7 @@
 /bazel-out
 
 # Node
+*/node_modules
 /node_modules
 npm-debug.log
 yarn-error.log
@@ -54,3 +55,6 @@ venv/
 # System files
 .DS_Store
 Thumbs.db
+
+# CopilotKit
+.copilotkit
