@@ -1,0 +1,1 @@
+"""Notes bounded context."""
